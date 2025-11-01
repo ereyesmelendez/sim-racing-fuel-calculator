@@ -1,0 +1,5 @@
+{
+  "name": "Sim Racing Fuel Calculator",
+  "description": "A fuel calculator for sim racing enthusiasts. Calculate total fuel needed, required pitstops, and fuel-saving targets to optimize your race strategy.",
+  "requestFramePermissions": []
+}
